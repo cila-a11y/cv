@@ -1,42 +1,70 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+﻿<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Cecília Castro Personal Page</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cecília Castro | Academic CV</title>
+  <meta name="description" content="Academic profile, research interests and publications of Cecília Castro.">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body>
-  <table cellspacing = "50">
-    <tr>
-      <td><img src="cila2021.png" alt="cecilia profile picture"></td>
-      <td><h1> Cecília Castro </h1>
-      <p><em>University Professor</em></p>
-      <p>I am a full time professor at <strong><a href="http://www.math.uminho.pt">Minho's University, Braga, Portugal 🇵🇹</a></strong></p></td>
-    </tr>
-  </table>
-  <hr>
-  <h3>Research Areas</h3>
-  <ol>
-    <li>Statistics and its Applications</li>
-    <li>Statistical Models</li>
-    <li>Statistical Learning</li>
-    <li>Parametric and NonParametric Inference</li>
-    <li>Data Science</li>
-  </ol>
-  <h3>Author Identifiers</h3>
-<ul>
-  <li>Ciência ID 2B14-A02E-F4AB</li>
-  <li>ORCID ID 0000-0001-9897-8186</li>
-  <li>Scopus Author Id7005553813</li>
-  </ul>
+  <main class="container">
+    <header class="profile">
+      <img src="assets/img/profile.png" alt="Cecília Castro" class="profile-photo">
 
-  <h3> Main Papers </h3>
-  <a href="PublishedPapers.html">Papers in International Scientific Periodicals with Referees</a>
-  <h3>Programming Languages</h3>
-    <ul>
-      <li>R, Python, Camel, Java, C++, C, HTML, CSS</li>
-    </ul>
-  </body>
+      <div>
+        <h1>Cecília Castro</h1>
+        <p class="subtitle">Statistics, Data Science and Applied Statistical Modelling</p>
+
+        <p>
+          Academic researcher in Statistics, with interests in statistical modelling,
+          inference, survival analysis, reliability, data science, and interdisciplinary
+          applications in health, engineering and transportation.
+        </p>
+
+        <p class="links">
+          <a href="https://orcid.org/0000-0001-9897-8186">ORCID</a>
+          <a href="https://www.cienciavitae.pt/portal/en/2B14-A02E-F4AB">Ciência Vitae</a>
+          <a href="pages/publications.html">Publications</a>
+        </p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Research areas</h2>
+      <ul>
+        <li>Statistical inference and statistical modelling</li>
+        <li>Survival analysis and reliability</li>
+        <li>Parametric and nonparametric methods</li>
+        <li>Data science, machine learning and applied analytics</li>
+        <li>Applications in health sciences, engineering, transportation and decision support</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Author identifiers</h2>
+      <ul>
+        <li>ORCID: <a href="https://orcid.org/0000-0001-9897-8186">0000-0001-9897-8186</a></li>
+        <li>Ciência Vitae: <a href="https://www.cienciavitae.pt/portal/en/2B14-A02E-F4AB">2B14-A02E-F4AB</a></li>
+        <li>Scopus Author ID: 7005553813</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      <p>
+        The publication list is maintained from public ORCID metadata and can be updated
+        using the PowerShell script included in this repository.
+      </p>
+      <p>
+        <a class="button" href="pages/publications.html">View publication list</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>Academic CV source files maintained on GitHub.</p>
+    </footer>
+  </main>
+</body>
 </html>

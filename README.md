@@ -1,26 +1,36 @@
-# From Conceptual to Operational Metaverse: A Systematic Review and Technical Gap Analysis for Transportation
+﻿# Cecília Castro — Academic CV
 
-This repository contains the supplementary material, data files, and reproducibility artefacts for the article:
+This repository contains the source files for my public academic profile and curriculum vitae.
 
-**"From Conceptual to Operational Metaverse: A Systematic Review and Technical Gap Analysis for Transportation" (2025).**
+ORCID: https://orcid.org/0000-0001-9897-8186
 
-## 📁 Folder structure
+## Contents
 
-### `/data/`
-- `scopus_export.bib`: Original BibTeX export of all Scopus records matching the query.
-- `wos_export.bib`: Original BibTeX export from Web of Science.
-- `articles_raw_scopus.csv`: Raw CSV metadata exported from Scopus (before inclusion/exclusion).
-- `articles_raw_wos.csv`: Raw CSV metadata exported from WoS.
-- `articles_screened.csv`: Combined records (after deduplication and screening).
-- `articles_final_included.csv`: Final corpus of 101 articles, after full-text eligibility assessment.
+- `index.html`: main academic profile page.
+- `pages/publications.html`: publication list generated from public ORCID metadata.
+- `assets/`: CSS and image files used by the website.
+- `scripts/update-orcid.ps1`: PowerShell script used to retrieve public ORCID metadata and regenerate the publication list.
+- `data/`: structured data used to build or document the public CV page.
+- `data/metaverse-review/`: archived supplementary files from a previous review project.
 
-### `/scripts/`
-- `prisma_selection.R`: R script used to apply PRISMA filtering steps.
-- `cleaning_bibtex.R`: Optional script to clean/merge .bib files (remove duplicates, unify keys).
+## Updating the publication list
 
-### `/checklist/`
-- `PRISMA2020_checklist.pdf`: Completed PRISMA 2020 checklist used in the review protocol.
+The publication list is generated from the public ORCID record:
 
-## 📜 License
+- ORCID: `0000-0001-9897-8186`
 
-This repository is released under the MIT License (see `LICENSE` file).
+To update the publication data locally, run:
+
+    .\scripts\update-orcid.ps1
+
+Then check the generated page:
+
+    Start-Process .\pages\publications.html
+
+## Notes
+
+This repository is intended as a public academic profile. Research data and article-specific supplementary material should normally be stored in separate, article-specific repositories.
+
+## Copyright
+
+CV content and personal academic information are © Cecília Castro. Reuse of the website source files is permitted with appropriate attribution.
